@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>LogIn</title>
+	<link rel="stylesheet" href="CSS/log.css">
+</head>
+<body>
+	<div class="container">
+
+        <h2>Login</h2>
+
+        <form action="loginForm" method="post" autocomplete="off">
+                       
+            <div class="login">
+                <input type="email" name="email" autocomplete="off" required>
+                <label for="">E-mail</label>
+            </div>
+            
+            <div class="login">
+                <input type="password" name="password" autocomplete="new-password" required>
+                <label for="">Password</label>
+            </div>
+            
+            <button id="btn" type="submit">Login</button>
+          </form>
+      </div>
+      
+      <script>
+      	const params = new URLSearchParams(window.location.search);
+      	if(params.get("msg") === "loginRequired") {
+			alert("Please Login first to access this page.");
+			}
+      </script>
+</body>
+</html>

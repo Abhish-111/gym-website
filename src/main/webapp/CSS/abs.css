@@ -1,0 +1,357 @@
+@charset "UTF-8";
+
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+body{
+    font-family: 'Roboto', sans-serif;
+    background-color:rgb(1, 1, 14);
+    color: white;
+}
+
+nav{
+    position: fixed;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 0px 2px 6px 2px rgb(36, 35, 35);
+    padding: 20px;
+    background-color:rgb(1, 1, 14);
+	top:0;
+	z-index: 1000;
+    cursor: pointer;
+}
+.ulist{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#menuList li a{
+    margin-inline: 25px;
+    text-decoration: none;
+    color: white;
+}
+#menuList{
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    margin-right: 62px;
+    margin-top: 6px;
+}
+#menuList li button{
+    width: 100px;
+    height: 34px;
+    background-color: rgb(255, 136, 0);
+    /* border: 2px solid white; */
+    border: none;
+    color: white;
+    font-size: 18px;
+    /* border-radius: 2px; */
+}
+#menuList button:hover{
+    background-color: transparent;
+    cursor: pointer;
+    border: 2px solid white;
+    color: rgb(255, 136, 0);
+     
+}
+#menuList li a:hover{
+    color: rgb(255, 136, 0);
+    border-bottom: 2px solid rgb(255, 136, 0);
+}
+nav .logo{
+    margin-left: 33px;
+    margin-top: 3px;
+    font-size: 23px;
+    color: rgb(255, 136, 0);
+}
+#menuList li{
+    list-style: none;
+}
+
+.icon {
+    display: none;
+}
+
+
+
+.icon i{
+    color: white;
+    font-size: 25px;
+}
+
+.close {
+    display: none;
+}
+
+
+/* ABS SECTION */
+
+.abs-img {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.abs-img img {
+    width: 70%;
+    margin-top: 120px;
+    border-radius: 10px;
+}
+.anatomy, .external, .internal,.transverse, .serratus {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.text {
+    width: 40%;
+    margin-top: 80px;
+    text-align: left;
+    margin-left: 20px;
+}
+h2 {
+    font-size: 30px;
+    color: rgb(255, 136, 0);
+    margin-top: 100px;
+    margin-left: 20px;
+}
+p {
+    font-size: 20px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+h4 {
+    font-size: 25px;
+    color: rgb(250, 199, 106);
+    text-align: center;
+}
+.video {
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 70px;
+}
+video {
+    width: 50%;
+    border-radius: 10px;
+}
+hr {
+    width: 100%;
+    border: 1px solid rgb(128, 128, 128, 0.5);
+    margin-top: 30px;
+    margin-bottom: -30px;
+}
+h3 {
+    font-size: 22px;
+    color: rgb(250, 199, 106);
+    text-align: left;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+li {
+    font-size: 20px;
+    margin-left: 60px;
+}
+.Nimage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+.Nimage img {
+    width: 50%;
+    border-radius: 10px;
+    margin-top: 50px;
+}
+.side, .crunch, .swiper, .tuck, .slide-tuck {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+ol {
+    font-size: 20px;
+    color: rgb(255, 199, 94);
+}
+li {
+    color: white;
+}
+b {
+   color: rgb(255, 199, 94); 
+}
+#order-list {
+    font-size: 20px;
+    color: white;
+    margin-top: 20px;
+    margin-left: 25px;
+}
+#order-list li {
+    margin-left: 40px;
+    margin-right: 40px;
+}
+.side-crunch, .bridge, .knee, .corkscrew {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* Footer */
+
+.footer{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+    padding: 11px;
+    box-shadow: 0px 2px 8px 2px rgb(73, 72, 72);
+
+}
+.footer .footerText{
+    margin-inline: 70px;
+    margin-top: -60px;
+    margin-bottom: 33px;
+}
+.footerText p{
+    top: 12px;
+}
+
+
+
+@media only  screen and (max-width: 768px) {
+    #menuList{
+        width: 100%;
+        position: fixed;
+        top: 50px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        text-align: center;
+        background-color: rgb(1, 1, 14);
+        gap: 0;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    nav ul li {
+        padding: 15px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .icon {
+        display: block;
+        margin-right: 90px;
+    }
+    #menuList {
+        transition: all 0.5s;
+    }
+    .logo h1 {
+        font-size: 23px;
+        margin-left: -30px;
+    }
+    ul li button{
+        width: 90px;
+        height: 24px;
+        font-size: 12px;
+    /* border-radius: 2px; */
+    }
+
+
+    /* ABS SECTION */
+
+    .abs-img {
+        width: 100%;
+    }
+    .abs-img img {
+        width: 80%;
+        margin-top: 100px;
+    }
+    .anatomy, .external, .internal,.transverse, .serratus {
+        flex-direction: column;
+    }
+    .text {
+        width: 100%;
+        margin-top: 40px;
+    }
+    h2 {
+        font-size: 18px;
+        margin-top: 50px;
+        margin-left: 20px;
+    }
+    p {
+        font-size: 13px;
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+    h4 {
+        font-size: 14px;
+    }   
+    .video {
+        width: 100%;
+        margin-top: 70px;
+    }
+    video {
+        width: 80%;
+        border-radius: 10px;
+    }
+    h3 {
+        font-size: 16px;
+        margin-left: 15px;
+        margin-top: 15px;
+    }
+    li {
+        font-size: 13px;
+        margin-left: 40px;
+        margin-right: 20px;
+    }
+    .Nimage img {
+        width: 80%;
+        margin-top: 25px;
+    }
+    .side, .crunch, .swiper, .tuck, .slide-tuck {
+        flex-direction: column;
+    }
+    ol {
+        font-size: 15px;
+    }
+    #order-list {
+        font-size: 15px;
+        margin-left: 15px;
+    }
+    #order-list li {
+        margin-left: 40px;
+        margin-right: 40px;
+    }
+    .side-crunch, .bridge, .knee, .corkscrew {
+        flex-direction: column;
+    }
+
+
+
+    /* FOOTER */
+
+    .footer{
+        width: 100%;
+        margin-top: 2px;
+        padding: 3px;
+        box-shadow: grey; 
+        box-shadow: 0px 2px 8px 2px rgb(73, 72, 72); 
+    }
+    .footer .footerText{
+        margin-inline: 2px;
+        margin-top: -10px;
+        margin-bottom: 23px;
+    }
+    .footerText p{
+        top: 15px;
+        font-size: 10px;
+    }
+    .footerText h2 {
+        font-size: 12px;
+    }
+}

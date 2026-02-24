@@ -1,0 +1,311 @@
+@charset "UTF-8";
+
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+body{
+    font-family: 'Roboto', sans-serif;
+    background-color:rgb(1, 1, 14);
+    color: white;
+}
+
+nav{
+    position: fixed;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 0px 2px 6px 2px rgb(36, 35, 35);
+    padding: 20px;
+    background-color:rgb(1, 1, 14);
+
+    cursor: pointer;
+}
+.ulist{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#menuList li a{
+    margin-inline: 25px;
+    text-decoration: none;
+    color: white;
+}
+#menuList{
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    margin-right: 62px;
+    margin-top: 6px;
+}
+#menuList li button{
+    width: 100px;
+    height: 34px;
+    background-color: rgb(255, 136, 0);
+    /* border: 2px solid white; */
+    border: none;
+    color: white;
+    font-size: 18px;
+    /* border-radius: 2px; */
+}
+#menuList button:hover{
+    background-color: transparent;
+    cursor: pointer;
+    border: 2px solid white;
+    color: rgb(255, 136, 0);
+     
+}
+#menuList li a:hover{
+    color: rgb(255, 136, 0);
+    border-bottom: 2px solid rgb(255, 136, 0);
+}
+nav .logo{
+    margin-left: 33px;
+    margin-top: 3px;
+    font-size: 23px;
+    color: rgb(255, 136, 0);
+}
+#menuList li{
+    list-style: none;
+}
+
+.icon {
+    display: none;
+}
+
+
+
+.icon i{
+    color: white;
+    font-size: 25px;
+}
+
+.close {
+    display: none;
+}
+
+
+/* ZUMBA SECTION */
+
+.zumba-img {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.zumba-img img {
+    width: 80%;
+    height: auto;
+    margin-top: 120px;
+} 
+
+/* zumba text */
+
+.intro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.text{
+    width: 40%;
+    height: auto;
+    text-align: left;
+    margin-left: 20px;
+    margin-top: 40px;
+}
+.text h2 {
+    font-size: 30px;
+    color: rgb(255, 136, 0);
+}
+.text h4 {
+    font-size: 18px;
+    color: rgb(250, 199, 106);
+    margin-left: 25px;
+}
+.text p {
+    margin-left: 35px;
+    font-size: large;
+}
+.image{
+    width: 60%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 60px;
+}
+.image img{
+    width: 60%;
+    height: auto;
+}
+hr {
+    width: 98%;
+    border:  1px solid rgba(129, 129, 128, 0.9);
+    margin-left: 10px;
+    margin-top: 40px;   
+}
+
+/* STEP */
+
+.step {
+    margin-top: 30px;
+}
+
+/* TONING */
+.toning {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+/* AQUA */
+
+.aqua {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+/* SENTAO */
+
+.sentao {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+/* gold */
+
+.gold {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+/* Footer */
+
+.footer{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 33px;
+    padding: 11px;
+    box-shadow: 0px 2px 8px 2px rgb(73, 72, 72);
+
+}
+.footer .footerText{
+    margin-inline: 70px;
+    margin-top: 43px;
+    margin-bottom: 33px;
+}
+.footerText p{
+    top: 22px;
+}
+
+
+@media only  screen and (max-width: 768px) {
+    #menuList{
+        width: 100%;
+        position: fixed;
+        top: 50px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        text-align: center;
+        background-color: rgb(1, 1, 14);
+        gap: 0;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    nav ul li {
+        padding: 15px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .icon {
+        display: block;
+        margin-right: 90px;
+    }
+    #menuList {
+        transition: all 0.5s;
+    }
+    .logo h1 {
+        font-size: 23px;
+        margin-left: -30px;
+    }
+    ul li button{
+        width: 90px;
+        height: 24px;
+        font-size: 12px;
+    /* border-radius: 2px; */
+    }
+
+    /* ZUMBA SECTION */
+
+    .zumba-img img {
+        width: 90%;
+        height: auto;
+        margin-top: 90px;
+    }
+    .intro {
+        flex-direction: column;
+    }
+    .text {
+        width: 90%;
+        margin-top: 15px;
+        margin-left: 15px;
+    }
+    .text h2 {
+        font-size: 25px;
+    }
+    .text h4 {
+        font-size: 14px;
+        margin-left: 15px;
+    }
+    .text p {
+        margin-left: 25px;
+        font-size: medium;
+    }
+    .image{
+        width: 100%;
+        margin-top: 30px;
+    }
+    .image img{
+        width: 80%;
+    }
+    .toning, .step, .aqua, .sentao, .gold {
+        flex-direction: column;
+    }
+
+
+    /* FOOTER */
+
+    .footer{
+        width: 100%;
+        margin-top: 28px;
+        padding: 7px;
+        box-shadow: grey; 
+        box-shadow: 0px 2px 8px 2px rgb(73, 72, 72); 
+    }
+    .footer .footerText{
+        margin-inline: 10px;
+        margin-top: 38px;
+        margin-bottom: 23px;
+    }
+    .footerText p{
+        top: 15px;
+        font-size: 12px;
+    }
+    .footerText h2 {
+        font-size: 17px;
+    }
+}
